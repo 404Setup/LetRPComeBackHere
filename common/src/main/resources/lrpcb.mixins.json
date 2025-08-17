@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "one.pkg.lrpcb.shared.mixin",
+  "refmap": "lrpcb.refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractPackResourcesMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+	}
+}
